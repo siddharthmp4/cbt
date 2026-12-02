@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Guides are meant to be indexed and served inline.
+Allow: /docs/
